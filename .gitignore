@@ -1,0 +1,11 @@
+*.o
+*.d
+*.bak
+*.3AC
+kotlin_compiler
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+.venv/
+__pycache__/
